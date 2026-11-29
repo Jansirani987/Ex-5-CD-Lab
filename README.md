@@ -73,8 +73,6 @@ void yyerror(const char *msg) {
 
 # OUTPUT
 
-<img width="677" height="560" alt="image" src="https://github.com/user-attachments/assets/9187874a-0f26-4f58-8f0a-c0cc3b23a8b2" />
-
 <img width="710" height="637" alt="image" src="https://github.com/user-attachments/assets/e4baef0d-1e5a-409a-901f-8e686d37116c" />
 
 # RESULT
